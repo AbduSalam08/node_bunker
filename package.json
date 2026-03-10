@@ -1,0 +1,23 @@
+{
+  "name": "node_bunker",
+  "version": "1.0.0",
+  "description": "node basics learning",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AbduSalam08/node_bunker.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/AbduSalam08/node_bunker/issues"
+  },
+  "homepage": "https://github.com/AbduSalam08/node_bunker#readme",
+  "dependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
