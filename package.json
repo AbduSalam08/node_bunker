@@ -2,10 +2,10 @@
   "name": "node_bunker",
   "version": "1.0.0",
   "description": "node basics learning",
-  "main": "app.js",
+  "main": "app.mjs",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon app.js"
+    "start": "nodemon app.mjs"
   },
   "repository": {
     "type": "git",
@@ -17,6 +17,7 @@
     "url": "https://github.com/AbduSalam08/node_bunker/issues"
   },
   "homepage": "https://github.com/AbduSalam08/node_bunker#readme",
+  "type": "module",
   "dependencies": {
     "express": "^5.2.1",
     "nodemon": "^3.1.14"
